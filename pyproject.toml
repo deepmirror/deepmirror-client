@@ -36,7 +36,7 @@ dev = [
   "ruff>=0.15.0",
   "mypy==2.4.1",
   "types-tqdm==4.70.0.20261122",
-  "pandas-stubs==3.1.0.261029",
+  "pandas-stubs==3.1.2.261202",
 ]
 
 [project.urls]
